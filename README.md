@@ -55,7 +55,3 @@ Copyright © NexxaCodeID. All rights reserved. The software is provided under th
 
 * Support: `support@codeaethra.tech`
 * Security vulnerabilities: see [SECURITY.md](SECURITY.md) or email `security@codeaethra.tech`
-
-```
-
-```
