@@ -1,41 +1,29 @@
+Markdown
 # Aethra Releases
 
-Official download repository for **Aethra** by **NexxaCodeID** — a native Windows desktop AI workspace that connects your code editor or game engine to the AI tools you already use.
+Official Windows x64 installer releases and checksums for **Aethra Desktop AI Workspace** by **NexxaCodeID**.
 
-This repository hosts the **official Windows installers, checksums, and release notes** for each version of Aethra. It does not contain the application source code.
-
-## Download
-
-Get the latest version from the [Releases](https://github.com/NexxaCodeID-Agency/aethra-releases/releases/latest) page:
-
-- **Platform:** Windows 10 / 11 (64-bit)
-- **Direct download (always latest):** `https://github.com/NexxaCodeID-Agency/aethra-releases/releases/latest/download/Aethra-Setup.exe`
 - **Website & Docs:** https://codeaethra.tech
+- **Download Latest:** https://github.com/NexxaCodeID-Agency/aethra-releases/releases/latest/download/Aethra-Setup.exe
+- **Support / Security:** `support@codeaethra.tech` · `security@codeaethra.tech`
 
-Older versions and full changelogs are available under [Releases](https://github.com/NexxaCodeID-Agency/aethra-releases/releases).
+## Verify Your Download (SHA-256)
 
-## Verify your download
-
-Every release includes a `SHA256SUMS.txt` file (and displays the SHA-256 hash in the release notes). After downloading, verify the installer before running it:
+Compare the checksum of `Aethra-Setup.exe` against the `SHA256SUMS.txt` attached to each release:
 
 **PowerShell:**
 ```powershell
 Get-FileHash .\Aethra-Setup.exe -Algorithm SHA256
-
 ```
-
-**Command Prompt:**
-
-```bat
-certutil -hashfile "Aethra-Setup.exe" SHA256
-
+Command Prompt (cmd):
+```
+certutil -hashfile Aethra-Setup.exe SHA256
 ```
 
 Compare the output with `SHA256SUMS.txt`. If they do not match, **do not run the installer** and contact `support@codeaethra.tech`.
 
-### Note on Windows SmartScreen
-
-Aethra installers are currently **unsigned** while OV Code Signing is being prepared. Because of this, Windows SmartScreen or your browser may display an *"Unknown publisher"* warning. Once you have confirmed the SHA-256 checksum matches the official release, select **More info → Run anyway** to install.
+## Windows SmartScreen Notice
+Aethra installers are currently unsigned during early release, so Windows SmartScreen may display an Unknown publisher prompt. Always verify that your download comes from codeaethra.tech or this repository and matches the published SHA-256 hash before clicking More info → Run anyway.
 
 ## Security highlights
 
